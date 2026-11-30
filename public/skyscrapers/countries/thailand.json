@@ -53,7 +53,7 @@
     "name": "Pullman Bangkok Hotel G",
     "year": "2012",
     "height": null,
-    "image": null,
+    "image": "https://www.stylishtraveltips.com/wp-content/uploads/2016/01/Pullman-Exterior-3kl.jpg",
     "latitude": 13.725277777,
     "longitude": 100.523888888,
     "state": null,
@@ -70,10 +70,20 @@
     "wikidata": "Q2376507"
   },
   {
+    "name": "Indra Hotel and Ratchaprarop Shopping Centre (Bankok)",
+    "year": "1971",
+    "height": 258.0,
+    "image": "https://images.trvl-media.com/lodging/1000000/10000/7900/7900/73ef1268.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+    "latitude": 13.72102356,
+    "longitude": 100.51078796,
+    "state": null,
+    "wikidata": "ADD11292026INDRA"
+  },
+  {
     "name": "The Pano",
     "year": "2010",
     "height": null,
-    "image": null,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/The_Pano_Bangkok_%28cropped%29.jpg/500px-The_Pano_Bangkok_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "latitude": 13.6716,
     "longitude": 100.542,
     "state": null,
