@@ -5541,7 +5541,7 @@
   },
   {
     "name": "AT&T Michigan Headquarters",
-    "year": null,
+    "year": "1918",
     "height": null,
     "image": "http://commons.wikimedia.org/wiki/Special:FilePath/At%20and%20t%20addition%20Detroit.jpg",
     "latitude": 42.3325,
@@ -8368,6 +8368,36 @@
     "longitude": -85.184166666,
     "state": "Michigan",
     "wikidata": "Q65066396"
+  },
+  {
+    "name": "Comerica Tower",
+    "year": "1993",
+    "height": null,
+    "image": "https://s3.amazonaws.com/hines-images/comerica-tower-at-detroit-center/Comerica-Tower_Exterior_updated_hres.jpg",
+    "latitude": 42.321388888,
+    "longitude": -85.184166666,
+    "state": "Michigan",
+    "wikidata": "ADDCOMERICA1993"
+  },
+  {
+    "name": "Huntington Bank Tower",
+    "year": "2022",
+    "height": null,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/New_Huntington_Tower_image.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "latitude": 42.321388888,
+    "longitude": -85.184166666,
+    "state": "Michigan",
+    "wikidata": "ADDHUNTINGTON2022"
+  },
+  {
+    "name": "One Campus Martius (Compuware Building)",
+    "year": "2003",
+    "height": null,
+    "image": "https://archipedia-images.s3.amazonaws.com/360/MI-01-WN21-001.jpg",
+    "latitude": 42.321388888,
+    "longitude": -85.184166666,
+    "state": "Michigan",
+    "wikidata": "ADDONECAMPUSMARTIUS2003"
   },
   {
     "name": "Heritage Tower",
