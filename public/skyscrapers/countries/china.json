@@ -60,6 +60,16 @@
     "wikidata": "ADD11262026MAO"
   },
   {
+    "name": "CCTV Headquarters",
+    "year": "2004",
+    "height": null,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/China_Central_Television_HQ%2C_from_China_World_Trade_Centre_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "latitude": 22.277777777,
+    "longitude": 114.163888888,
+    "state": null,
+    "wikidata": "ADD4571223CCTVHEAD"
+  },
+  {
     "name": "Zhuhai Jinwan Civic Art Centre",
     "year": "2023",
     "height": null,
