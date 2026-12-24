@@ -70,16 +70,6 @@
     "wikidata": "Q900353"
   },
   {
-    "name": "Company Business Towers",
-    "year": "2013",
-    "height": 136.0,
-    "image": null,
-    "latitude": -23.64027778,
-    "longitude": -46.72222222,
-    "state": null,
-    "wikidata": "Q918489"
-  },
-  {
     "name": "Martinelli Building",
     "year": "1929",
     "height": null,
@@ -418,26 +408,6 @@
     "longitude": -38.525371,
     "state": null,
     "wikidata": "Q10323861"
-  },
-  {
-    "name": "Q10353582",
-    "year": "2012",
-    "height": null,
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Premier%20Unique.jpg",
-    "latitude": null,
-    "longitude": null,
-    "state": null,
-    "wikidata": "Q10353582"
-  },
-  {
-    "name": "Q10387764",
-    "year": null,
-    "height": null,
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Universe%20Life%20Square.jpg",
-    "latitude": null,
-    "longitude": null,
-    "state": null,
-    "wikidata": "Q10387764"
   },
   {
     "name": "WTorre Plaza",
