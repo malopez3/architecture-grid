@@ -13180,6 +13180,36 @@
     "wikidata": "Q110895768"
   },
   {
+    "name": "Wick Alumni Center",
+    "year": "1985",
+    "height": null,
+    "image": "https://archipedia-images.s3.amazonaws.com/full/NE-01-109-0040_001.jpg",
+    "latitude": 41.2581,
+    "longitude": -95.9351,
+    "state": "Nebraska",
+    "wikidata": "ADDWICKALUMNICENTER"
+  },
+  {
+    "name": "Howard L. Hawks Hall",
+    "year": "2017",
+    "height": null,
+    "image": "https://www.ramsa.com/sites/default/files/A12064%202017A81_401.jpg",
+    "latitude": 41.2581,
+    "longitude": -95.9351,
+    "state": "Nebraska",
+    "wikidata": "ADDHOWARDLHAWKSHALL"
+  },
+  {
+    "name": "Weber Fine Arts Building",
+    "year": "1992",
+    "height": null,
+    "image": "https://www.unomaha.edu/college-of-communication-fine-arts-and-media/school-of-arts/images/20240725_weber_03.jpg",
+    "latitude": 41.2581,
+    "longitude": -95.9351,
+    "state": "Nebraska",
+    "wikidata": "ADDWEBERFINEARTSBUILDING"
+  },
+  {
     "name": "75 Wall Street",
     "year": "1987",
     "height": 143.0,
