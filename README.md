@@ -1,8 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Architecture Grids
+
+**Architecture Grids** is an interactive learning resource exploring architecture from around the world.
+
+Hosted at [architecturegrids.com](https://architecturegrids.com), the website helps users discover how architecture varies across different countries, U.S. states, and historical periods.
+
+## About the Project
+
+Every day, the website randomly selects:
+- **2 countries**
+- **1 U.S. state**
+- **3 decades**
+
+Users can explore buildings matching these geographic locations and time periods, providing an opportunity to learn about architectural styles, notable structures, and how architecture has evolved across different regions and eras.
+
+The website's design is inspired by [Hoop Grids](https://hoopgrids.com), adapting its grid-based concept to architecture.
+
+## Data
+
+Building information is sourced primarily from Wikipedia.
+
+The dataset is a work in progress and is partially incomplete. Updates are made regularly to expand coverage and improve the dataset, with the goal of ensuring that every major country, U.S. state, and decade combination has at least one building represented.
+
+## Skills Developed
+
+- Web development
+- Data collection and organization
+- Working with geographic and historical datasets
+- Building an interactive web application
 
 ## Getting Started
 
-First, run the development server:
+To run a local copy of the project, first install the dependencies:
+
+```bash
+npm install
+```
+
+Then, start the development server:
 
 ```bash
 npm run dev
@@ -14,23 +48,18 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the local version of the website.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Technologies
 
-## Learn More
+This project is built with [Next.js](https://nextjs.org), using `create-next-app` as its starting point.
 
-To learn more about Next.js, take a look at the following resources:
+It also uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to optimize and load [Geist](https://vercel.com/font).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The website is hosted online at [architecturegrids.com](https://architecturegrids.com).
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The project can also be deployed using the [Vercel Platform](https://vercel.com).your-application/deploying) for more details.
