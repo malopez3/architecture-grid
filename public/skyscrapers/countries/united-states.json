@@ -3773,7 +3773,7 @@
     "name": "One Riverview (Newark)",
     "year": "2018",
     "height": null,
-    "image": null,
+    "image": "https://cdn.skyrisecities.com/sites/default/files/images/projects/19409/19409-55813.jpeg",
     "latitude": 40.7402,
     "longitude": -74.1671,
     "state": "New Jersey",
@@ -16583,11 +16583,31 @@
     "name": "Trump Bay Street",
     "year": "2016",
     "height": null,
-    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Trump%20Plaza%20and%20Trump%20Bay%20Street%20apartments%2C%20Jersey%20City%2C%20New%20Jersey%2C%20US.jpg",
+    "image": "https://ajdconstruction.net/photos/files/448/large/tump-plaza-01@2x.jpg?1572895879",
     "latitude": 40.719687,
     "longitude": -74.035624,
     "state": "New Jersey",
     "wikidata": "Q38251129"
+  },
+  {
+    "name": "The James Monroe (Jersey City)",
+    "year": "1989",
+    "height": null,
+    "image": "https://images.skyscrapercenter.com/building/jcmonroe2a.jpg",
+    "latitude": 40.719687,
+    "longitude": -74.035624,
+    "state": "New Jersey",
+    "wikidata": "ADDJAMESMONROE"
+  },
+  {
+    "name": "99 Hudson Street",
+    "year": "2020",
+    "height": null,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/99_Hudson_St_Jersey_City.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "latitude": 40.719687,
+    "longitude": -74.035624,
+    "state": "New Jersey",
+    "wikidata": "ADD99HUDSON"
   },
   {
     "name": "Pacific Building",
