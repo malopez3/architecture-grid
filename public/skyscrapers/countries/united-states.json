@@ -11220,6 +11220,46 @@
     "wikidata": "Q5952858"
   },
   {
+    "name": "500 Marquette",
+    "year": "1986",
+    "height": null,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Abq_Petroleum_Bldg.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "latitude": 35.0862,
+    "longitude": -106.651,
+    "state": "New Mexico",
+    "wikidata": "ADD850112027500MARQUETTE"
+  },
+  {
+    "name": "Metropolitan Courthouse",
+    "year": "2003",
+    "height": null,
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Metropolitan_Courthouse_Albuquerque_New_Mexico.jpg/1280px-Metropolitan_Courthouse_Albuquerque_New_Mexico.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "latitude": 35.0862,
+    "longitude": -106.651,
+    "state": "New Mexico",
+    "wikidata": "ADD850112027METROPOLITANCOURTHOUSE"
+  },
+  {
+    "name": "Anasazi Downtown",
+    "year": "2014",
+    "height": null,
+    "image": "https://aic-gc.com/wp-content/uploads/2014/09/Anasazi-11-721x1030.jpgl",
+    "latitude": 35.0862,
+    "longitude": -106.651,
+    "state": "New Mexico",
+    "wikidata": "ADDANASAZIOWNTOWN"
+  },
+  {
+    "name": "Presbyterian Hospital Patient Tower ",
+    "year": "2022",
+    "height": null,
+    "image": "https://www.dekkerdesign.org/content/uploads/2023/01/Presbyterian-Hospital-New-Tower-Exterior_SW-View-e1674237276734.jpg",
+    "latitude": 35.0862,
+    "longitude": -106.651,
+    "state": "New Mexico",
+    "wikidata": "ADDPRESBYTERIANHOSPITALPATIENTTOWER"
+  },
+  {
     "name": "Hyatt Regency Chicago",
     "year": "1974",
     "height": null,
